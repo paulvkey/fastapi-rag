@@ -1,0 +1,11 @@
+.venv/
+**/node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env*
+*.cred
+*.enc
+*secrets*.json
+settings.local.json
+http-mcp.local.json

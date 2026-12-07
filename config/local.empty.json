@@ -1,0 +1,23 @@
+{
+  "schema": 3,
+  "mode": "local",
+  "model_route": "internal-approved",
+  "backends": {
+    "ragflow": {
+      "enabled": true,
+      "base_url": "http://127.0.0.1:8080"
+    },
+    "weknora": {
+      "enabled": true,
+      "base_url": "http://127.0.0.1:8180"
+    }
+  },
+  "principals": {},
+  "catalog": {
+    "libraries": {},
+    "documents": {}
+  },
+  "oauth": null,
+  "authority_url": null,
+  "cache_ttl_seconds": 60
+}

@@ -1,0 +1,7 @@
+{
+  "gatewayUrl": "http://127.0.0.1:8093",
+  "host": "127.0.0.1",
+  "port": 8094,
+  "publicUrl": "https://knowledge.corp.example/mcp",
+  "issuer": "https://login.corp.example"
+}

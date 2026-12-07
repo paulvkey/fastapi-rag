@@ -1,0 +1,29 @@
+{
+  "schema": 3,
+  "mode": "enterprise",
+  "model_route": "internal-approved",
+  "backends": {
+    "ragflow": {
+      "enabled": true,
+      "base_url": "http://127.0.0.1:8080"
+    },
+    "weknora": {
+      "enabled": true,
+      "base_url": "http://127.0.0.1:8180"
+    }
+  },
+  "principals": {},
+  "catalog": {
+    "libraries": {},
+    "documents": {}
+  },
+  "oauth": {
+    "issuer": "https://login.corp.example",
+    "introspection_url": "https://login.corp.example/oauth/introspect",
+    "client_id": "fastapi-rag",
+    "resource": "https://knowledge.corp.example/mcp",
+    "scope": "knowledge.retrieve"
+  },
+  "authority_url": "https://permissions.corp.example",
+  "cache_ttl_seconds": 60
+}
